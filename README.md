@@ -1,4 +1,4 @@
-# 「12月20日」最高速度21.7M/S，2026年Singbox节点/Clash节点/V2ray节点/SSR节点/Shadowrocket节点免费机场订阅链接地址，翻墙机场推荐  更新时间 2026-12-20 08:50:01
+# 「12月28日」最高速度19.8M/S，2026年V2ray节点/Clash节点/Shadowrocket节点/Singbox节点/SSR节点免费机场订阅链接地址，翻墙机场推荐  更新时间 2026-12-28 11:33:37
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://linuxclash.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://linuxclash.github.io/uploads/2026/12/0-20261220.yaml
-- https://linuxclash.github.io/uploads/2026/12/1-20261220.yaml
-- https://linuxclash.github.io/uploads/2026/12/2-20261220.yaml
-- https://linuxclash.github.io/uploads/2026/12/3-20261220.yaml
-- https://linuxclash.github.io/uploads/2026/12/4-20261220.yaml
+- https://linuxclash.github.io/uploads/2026/12/0-20261228.yaml
+- https://linuxclash.github.io/uploads/2026/12/1-20261228.yaml
+- https://linuxclash.github.io/uploads/2026/12/2-20261228.yaml
+- https://linuxclash.github.io/uploads/2026/12/3-20261228.yaml
+- https://linuxclash.github.io/uploads/2026/12/4-20261228.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://linuxclash.github.io/uploads/2026/12/0-20261220.txt
-- https://linuxclash.github.io/uploads/2026/12/1-20261220.txt
-- https://linuxclash.github.io/uploads/2026/12/2-20261220.txt
-- https://linuxclash.github.io/uploads/2026/12/3-20261220.txt
-- https://linuxclash.github.io/uploads/2026/12/4-20261220.txt
+- https://linuxclash.github.io/uploads/2026/12/0-20261228.txt
+- https://linuxclash.github.io/uploads/2026/12/1-20261228.txt
+- https://linuxclash.github.io/uploads/2026/12/2-20261228.txt
+- https://linuxclash.github.io/uploads/2026/12/3-20261228.txt
+- https://linuxclash.github.io/uploads/2026/12/4-20261228.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://linuxclash.github.io/uploads/2026/12/20261220.json
+- https://linuxclash.github.io/uploads/2026/12/20261228.json
 
 ## 更多Clash节点订阅 ：
 
